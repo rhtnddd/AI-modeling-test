@@ -1,0 +1,9 @@
+﻿실험명,모델,주요_하이퍼파라미터,스케일링,train_실루엣,valid_실루엣,비고
+KMeans_스케일링없음,KMeans,"n_clusters=4, n_init=auto(기본값)",없음,0.5153,0.4699,Train 군집크기 0:62 / 1:78 / 2:18 / 3:47 | Valid 군집크기 0:51 / 1:57 / 2:8 / 3:22
+계층적(ward)_스케일링없음,계층적(ward),"n_clusters=4, linkage=ward",없음,0.488,0.4358,Train 군집크기 0:73 / 1:48 / 2:26 / 3:58 | Valid 군집크기 0:35 / 1:49 / 2:16 / 3:38
+GaussianMixture_스케일링없음,GaussianMixture,"n_components=4, covariance_type=full(기본값)",없음,0.3106,0.12,Train 군집크기 0:104 / 1:62 / 2:23 / 3:16 | Valid 군집크기 0:22 / 1:67 / 2:11 / 3:38
+DBSCAN_스케일링없음,DBSCAN,"eps=0.5, min_samples=5",없음,0.5262,0.6139,Train 군집크기 -1:1 / 0:204 | Valid 군집크기 -1:1 / 0:137
+KMeans_스케일링,KMeans,"n_clusters=4, n_init=auto(기본값)",StandardScaler,0.3279,0.2354,Train 군집크기 0:75 / 1:59 / 2:53 / 3:18 | Valid 군집크기 0:2 / 1:12 / 2:44 / 3:80
+계층적(ward)_스케일링,계층적(ward),"n_clusters=4, linkage=ward",StandardScaler,0.3074,0.2644,Train 군집크기 0:75 / 1:99 / 2:19 / 3:12 | Valid 군집크기 0:12 / 1:21 / 2:39 / 3:66
+GaussianMixture_스케일링,GaussianMixture,"n_components=4, covariance_type=full(기본값)",StandardScaler,0.285,0.1874,Train 군집크기 0:51 / 1:72 / 2:66 / 3:16 | Valid 군집크기 0:4 / 1:21 / 2:72 / 3:41
+DBSCAN_스케일링,DBSCAN,"eps=0.5, min_samples=5",StandardScaler,0.0597,-0.1603,Train 군집크기 -1:43 / 0:5 / 1:131 / 2:7 / 3:9 / 4:10 | Valid 군집크기 -1:116 / 1:10 / 3:3 / 4:9
